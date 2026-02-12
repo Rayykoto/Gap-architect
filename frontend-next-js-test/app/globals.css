@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahkan kustomisasi global Intent UI di sini jika perlu */
+body {
+  @apply bg-[#fafafa] text-slate-900 antialiased;
+}
